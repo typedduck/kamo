@@ -65,17 +65,3 @@ time.
 This project is licensed under the MIT License or the Apache License 2.0, at
 your option. For details, see the `LICENSE-MIT` and `LICENSE-APACHE` files for
 more information.
-
-## Support
-
-If you like this project and want to support it, you can do so by:
-
-- Giving it a star on GitHub.
-- Sharing it with your friends.
-- Contributing to the project by opening an issue or a pull request.
-- Donating to the project by using the following links:
-  - Bitcoin (Taproot): `bc1pqdck3v3r7sa4mgl0dztfzufa4xg66g8cpcgwvjax9rtx6mlxafdqcgw3g2`
-  - Bitcoin (Segwit): `bc1qet2ypmsxtx6mc03329ft5a736fy906flm4c42a9d3e7mvu872tcs8myzs6`
-  - [Patreon](https://www.patreon.com/typedduck)
-
-Patreon supporters will be listed in the `SUPPORTERS.md` file.
